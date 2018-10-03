@@ -1,5 +1,3 @@
-# Abstrakt
-
 1. Stručne charakterizujte markdown jazyk a technológiu Web Workers.
 1. Analyzujte procesy pre editáciu dokumentov a špecifikujte katalóg používateľských požiadaviek.
 1. Vytvorte funkčný a dátový model aplikácie s využitím vybraných diagramov UML.
